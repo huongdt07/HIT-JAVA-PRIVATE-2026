@@ -28,7 +28,6 @@ public class HitShop {
             System.out.print("Chọn: ");
 
             choice = Integer.parseInt(sc.nextLine());
-
             switch (choice) {
                 case 1:
                     addOrder(sc);
